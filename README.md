@@ -31,7 +31,13 @@ my-project-context/
 
 And one habit: **read first, write last.**
 
-## Start in one evening
+## Start with one prompt
+
+Copy the text of [`prompts/start.en.md`](prompts/start.en.md) into Claude or ChatGPT. The chat reads this template, asks you a few questions, then creates a new context repository or fills the one you have. If it cannot write to your Git, it gives you ready files and commands.
+
+Other languages: [Русский](prompts/start.ru.md), [Қазақша](prompts/start.kk.md). The chat will talk and keep the diary in that language.
+
+## Or do it by hand in one evening
 
 1. Create a **private** repository, for example `my-project-context`.
 2. Copy the contents of [`template/`](template) into it:

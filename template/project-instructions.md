@@ -1,4 +1,4 @@
-Paste the text below into the instructions of your Claude project.
+Paste the text below into the project instructions in Claude or ChatGPT.
 
 ---
 
