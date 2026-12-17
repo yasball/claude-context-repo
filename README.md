@@ -1,8 +1,8 @@
-# Claude Context Repo
+# Unabridged Context Repo
 
 **English** · [Русский](README.ru.md) · [Қазақша](README.kk.md)
 
-A shared diary for your AI sessions: one private Git repository that every session reads first and writes to last.
+A shared diary for your AI sessions: one private Git repository that every session reads first and writes to last. *Unabridged* means not shortened: nothing important is lost to a summary.
 
 ## The problem
 
@@ -43,9 +43,9 @@ Other languages: [Русский](prompts/start.ru.md), [Қазақша](prompts
 2. Copy the contents of [`template/`](template) into it:
 
    ```bash
-   git clone https://github.com/yasball/claude-context-repo
+   git clone https://github.com/yasball/unabridged-context-repo
    git clone https://github.com/YOU/my-project-context
-   cp -r claude-context-repo/template/. my-project-context/
+   cp -r unabridged-context-repo/template/. my-project-context/
    ```
 
 3. Open `AGENTS.md` and replace everything in `<angle brackets>`.
@@ -54,7 +54,7 @@ Other languages: [Русский](prompts/start.ru.md), [Қазақша](prompts
 
 Commit and push. The next session starts from there.
 
-Want to see it filled in? Look at [`example/`](example), a made-up project with two days.
+Want to see it filled in? Look at the example, a made-up project with two days: [English](example/en), [Русский](example/ru), [Қазақша](example/kk).
 
 ## What to store
 
@@ -88,4 +88,4 @@ This template comes from real work. On one product, the context repository got 6
 
 ## License
 
-[MIT](LICENSE). Made by [Yesbol Sariyev](https://github.com/yasball). This is an independent project, not an Anthropic product.
+[MIT](LICENSE). Made by [Yesbol Sariyev](https://github.com/yasball) together with Claude. This is an independent project, not an Anthropic product.

@@ -1,8 +1,8 @@
-# Claude Context Repo
+# Unabridged Context Repo
 
 [English](README.md) · **Русский** · [Қазақша](README.kk.md)
 
-Общий дневник для ваших ИИ-сессий: один приватный Git-репозиторий, который каждая сессия сначала читает, а в конце дополняет.
+Общий дневник для ваших ИИ-сессий: один приватный Git-репозиторий, который каждая сессия сначала читает, а в конце дополняет. *Unabridged* значит «несокращённый»: важное не теряется при пересказе.
 
 ## Проблема
 
@@ -43,9 +43,9 @@ my-project-context/
 2. Скопируйте в него содержимое папки [`template/`](template):
 
    ```bash
-   git clone https://github.com/yasball/claude-context-repo
+   git clone https://github.com/yasball/unabridged-context-repo
    git clone https://github.com/YOU/my-project-context
-   cp -r claude-context-repo/template/. my-project-context/
+   cp -r unabridged-context-repo/template/. my-project-context/
    ```
 
 3. Откройте `AGENTS.md` и замените всё, что стоит в `<угловых скобках>`.
@@ -54,7 +54,7 @@ my-project-context/
 
 Закоммитьте и запушьте. Следующая сессия начнёт с этого места.
 
-Как выглядит заполненный репозиторий, видно в [`example/`](example): там выдуманный проект и два дня. Файлы шаблона и примера на английском, вести дневник можно на любом языке.
+Как выглядит заполненный репозиторий, видно в примере: выдуманный проект и два дня, [на русском](example/ru), [English](example/en), [қазақша](example/kk). Шаблон на английском, а дневник можно вести на любом языке.
 
 ## Что хранить
 
@@ -88,4 +88,4 @@ my-project-context/
 
 ## Лицензия
 
-[MIT](LICENSE). Автор [Есбол Сариев](https://github.com/yasball). Это независимый проект, не продукт Anthropic.
+[MIT](LICENSE). Автор [Есбол Сариев](https://github.com/yasball), вместе с Claude. Это независимый проект, не продукт Anthropic.

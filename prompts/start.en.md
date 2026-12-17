@@ -3,7 +3,7 @@ Help me set up a context repository: one private Git repository that keeps the m
 Talk to me in English and write the repository in English.
 
 1. READ THE TEMPLATE
-Open https://github.com/yasball/claude-context-repo and read README.md, everything in template/ and the two days in example/. If you cannot open it, say so and ask me to attach the files. Do not rebuild the template from memory.
+Open https://github.com/yasball/unabridged-context-repo and read README.md, everything in template/ and the two days in example/en/. If you cannot open it, say so and ask me to attach the files. Do not rebuild the template from memory.
 
 2. ASK ME, IN ONE MESSAGE
 - What is the project, in one sentence?

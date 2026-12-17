@@ -1,8 +1,8 @@
-# Claude Context Repo
+# Unabridged Context Repo
 
 [English](README.md) · [Русский](README.ru.md) · **Қазақша**
 
-ЖИ-сессияларыңызға арналған ортақ күнделік: әр сессия алдымен оқып, соңында толықтыратын бір жабық Git-репозиторий.
+ЖИ-сессияларыңызға арналған ортақ күнделік: әр сессия алдымен оқып, соңында толықтыратын бір жабық Git-репозиторий. *Unabridged* «қысқартылмаған» дегенді білдіреді: маңызды нәрсе қысқаша мазмұнда жоғалмайды.
 
 ## Мәселе
 
@@ -43,9 +43,9 @@ my-project-context/
 2. Оған [`template/`](template) қалтасының ішіндегісін көшіріңіз:
 
    ```bash
-   git clone https://github.com/yasball/claude-context-repo
+   git clone https://github.com/yasball/unabridged-context-repo
    git clone https://github.com/YOU/my-project-context
-   cp -r claude-context-repo/template/. my-project-context/
+   cp -r unabridged-context-repo/template/. my-project-context/
    ```
 
 3. `AGENTS.md` файлын ашып, `<бұрыштық жақшадағының>` бәрін ауыстырыңыз.
@@ -54,7 +54,7 @@ my-project-context/
 
 Коммит жасап, push етіңіз. Келесі сессия осы жерден бастайды.
 
-Толтырылған репозиторийдің қандай болатынын [`example/`](example) қалтасынан көріңіз: онда ойдан шығарылған жоба мен екі күн бар. Шаблон мен мысал ағылшын тілінде, ал күнделікті кез келген тілде жүргізуге болады.
+Толтырылған репозиторийдің қандай болатынын мысалдан көріңіз: ойдан шығарылған жоба мен екі күн, [қазақша](example/kk), [English](example/en), [на русском](example/ru). Шаблон ағылшын тілінде, ал күнделікті кез келген тілде жүргізуге болады.
 
 ## Не сақтаймыз
 
@@ -88,4 +88,4 @@ my-project-context/
 
 ## Лицензия
 
-[MIT](LICENSE). Авторы [Есбол Сариев](https://github.com/yasball). Бұл тәуелсіз жоба, Anthropic өнімі емес.
+[MIT](LICENSE). Авторы [Есбол Сариев](https://github.com/yasball), Claude-пен бірге. Бұл тәуелсіз жоба, Anthropic өнімі емес.
